@@ -1,0 +1,120 @@
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 1.5rem;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.dotActive  { background: var(--accent); color: #fff; }
+.dotDone    { background: var(--accent); color: #fff; }
+.dotPending { background: var(--border); color: var(--text-faint); }
+
+.stepLabel {
+  font-size: 11px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+.stepLabelActive { color: var(--text); }
+
+.stepLine {
+  width: 20px;
+  height: 1.5px;
+  background: var(--border);
+  flex-shrink: 0;
+}
+
+.calcCard {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.sectionLabel {
+  color: var(--text-muted);
+  font-size: 12px;
+  margin-bottom: 0.85rem;
+  font-weight: 500;
+}
+
+/* Results */
+.resultGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.resultCard {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+
+.resultHighlight {
+  background: var(--accent-light);
+  border-color: var(--accent-border);
+}
+
+.resultLabel {
+  color: var(--text-faint);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.resultValue {
+  font-size: 24px;
+  font-weight: 500;
+  font-family: 'DM Serif Display', Georgia, serif;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.resultHighlight .resultValue {
+  color: var(--accent-text);
+}
+
+.resultSub {
+  color: var(--text-faint);
+  font-size: 11px;
+}
+
+.summaryCard {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 14px;
+}
+
+.summaryTitle {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.summaryItem {
+  color: var(--text-muted);
+  font-size: 12px;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}

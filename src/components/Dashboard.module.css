@@ -1,0 +1,134 @@
+.greeting {
+  color: var(--text-faint);
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.statCard {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+.statLabel {
+  color: var(--text-faint);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.statValue {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.statDelta {
+  color: var(--accent-text);
+  font-size: 11px;
+}
+
+.viewAll {
+  background: none;
+  border: none;
+  color: var(--accent-text);
+  font-size: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0;
+}
+.viewAll:hover { text-decoration: underline; }
+
+.ticketRow {
+  padding: 0.65rem 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ticketBorder {
+  border-bottom: 1.5px solid var(--border);
+}
+
+.ticketId {
+  color: var(--text-faint);
+  font-family: monospace;
+  font-size: 11px;
+  min-width: 56px;
+}
+
+.ticketTitle {
+  color: var(--text);
+  font-size: 12px;
+  flex: 1;
+  min-width: 120px;
+}
+
+.ticketAge {
+  color: var(--text-faint);
+  font-size: 11px;
+}
+
+.sideStack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ctaCard {
+  background: var(--accent-light);
+  border: 1.5px solid var(--accent-border);
+  border-radius: 12px;
+  padding: 1.1rem;
+}
+
+.ctaLabel {
+  color: var(--accent-text);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 5px;
+}
+
+.ctaTitle {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.kbMini {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.kbMiniLabel {
+  color: var(--text-faint);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.kbLink {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  border-bottom: 1.5px solid var(--border);
+  padding: 7px 0;
+  color: var(--accent-text);
+  font-size: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: color 0.15s;
+}
+.kbLink:last-child { border-bottom: none; }
+.kbLink:hover { color: var(--accent); }

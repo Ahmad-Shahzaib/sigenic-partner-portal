@@ -1,0 +1,186 @@
+.nav {
+  background: #1A1916;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 52px;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  border-bottom: 1px solid #2E2D29;
+}
+
+[data-theme="dark"] .nav {
+  background: #1E1D1A;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoIcon {
+  width: 24px;
+  height: 24px;
+  background: #1D9E75;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logoName {
+  color: #F7F6F2;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 15px;
+}
+
+.logoTag {
+  color: #6B6860;
+  font-size: 10px;
+  font-family: monospace;
+  display: none;
+}
+
+@media (min-width: 500px) {
+  .logoTag { display: inline; }
+}
+
+.desktopLinks {
+  display: none;
+  gap: 2px;
+  margin-left: 18px;
+}
+
+@media (min-width: 768px) {
+  .desktopLinks { display: flex; }
+}
+
+.navBtn {
+  background: transparent;
+  color: #9B9890;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: inherit;
+  transition: background 0.15s, color 0.15s;
+}
+
+.navBtn:hover {
+  background: #252420;
+  color: #D0CCC4;
+}
+
+.navBtnActive {
+  background: #252420;
+  color: #F0EDE6;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.darkBtn {
+  background: #252420;
+  border: 1px solid #3A3935;
+  border-radius: 20px;
+  padding: 4px 10px;
+  cursor: pointer;
+  color: #9B9890;
+  font-size: 11px;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+
+.darkBtn:hover {
+  background: #2E2D29;
+  color: #D0CCC4;
+}
+
+.logoutBtn {
+  background: #252420;
+  border: 1px solid #3A3935;
+  border-radius: 20px;
+  padding: 4px 10px;
+  cursor: pointer;
+  color: #9B9890;
+  font-size: 13px;
+  font-family: inherit;
+  transition: background 0.15s, color 0.15s;
+}
+.logoutBtn:hover { background: #2E2D29; color: #F09595; }
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #1D9E75;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Bottom tab nav */
+.tabNav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #1A1916;
+  border-top: 1px solid #2E2D29;
+  display: flex;
+  z-index: 200;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+[data-theme="dark"] .tabNav {
+  background: #1E1D1A;
+}
+
+@media (min-width: 768px) {
+  .tabNav { display: none; }
+}
+
+.tabBtn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #6B6860;
+  font-family: inherit;
+  font-size: 10px;
+  gap: 3px;
+  transition: color 0.15s;
+}
+
+.tabBtn:hover { color: #9B9890; }
+
+.tabBtnActive { color: #5DCAA5; }
+
+.tabIcon {
+  font-size: 16px;
+  line-height: 1;
+}
